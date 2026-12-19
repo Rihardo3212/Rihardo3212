@@ -5,7 +5,7 @@ IT student from Latvia. I mostly make small Windows tools for problems I keep ru
 ## Projects
 
 **[NGplus](https://github.com/Rihardo3212/NGplus)** (Rust, Slint)\
-I reinstall Windows every few months and got tired of setting everything up again. NewGame+ backs up apps, game saves, folders and Windows 11 settings before a reset and puts them back afterwards. It can also debloat the fresh install, and every tweak can be undone.
+I reinstall Windows every few months and got tired of setting everything up again. NGplus backs up apps, game saves, folders and Windows 11 settings before a reset and puts them back afterwards. It can also debloat the fresh install, and every tweak can be undone.
 
 **[DualLink](https://github.com/Rihardo3212/duallink)** (Rust, Slint)\
 Uses Ethernet and a phone hotspot at the same time through a local proxy, so big downloads finish faster on Windows.
