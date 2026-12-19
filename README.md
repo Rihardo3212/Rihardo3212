@@ -1,32 +1,24 @@
-<div align="center">
+# Hey, I'm Rihardo
 
-# Hi, I'm Rihardo
+IT student from Latvia. I mostly make small Windows tools for problems I keep running into myself, plus the odd browser extension or game.
 
-**Building practical Windows tools, browser extensions, and web games.**
+## Projects
 
-I like making lightweight, local-first software that solves everyday annoyances — fast, reversible, and without bloat.
+**[NewGame+](https://github.com/Rihardo3212/newgame-plus)** (Rust, Slint)\
+I reinstall Windows every few months and got tired of setting everything up again. NewGame+ backs up apps, game saves, folders and Windows 11 settings before a reset and puts them back afterwards. It can also debloat the fresh install, and every tweak can be undone.
 
-![Rust](https://img.shields.io/badge/Rust-B7410E?logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?logo=svelte&logoColor=white)
-![Slint](https://img.shields.io/badge/Slint-2379F4)
-![Windows](https://img.shields.io/badge/Windows-0078D4?logo=windows&logoColor=white)
+**[DualLink](https://github.com/Rihardo3212/duallink)** (Rust, Slint)\
+Uses Ethernet and a phone hotspot at the same time through a local proxy, so big downloads finish faster on Windows.
 
-</div>
+**[Party Pit](https://github.com/Rihardo3212/party-pit)** (Svelte 5, Firebase) · [play it here](https://rihardo3212.github.io/party-pit/)\
+26 party games in the browser. Put it on a TV, everyone joins with a room code and uses their phone as the controller.
 
-## Featured projects
+**[App Volume for OpenDeck](https://github.com/Rihardo3212/opendeck-app-volume)** (Go)\
+OpenDeck plugin I made for my own stream controller. The keys and knobs control the volume of individual apps.
 
-| | Project | What it does | Stack |
-|---|---|---|---|
-| 🔄 | **[NewGame+](https://github.com/Rihardo3212/newgame-plus)** | Back up apps, game saves, folders and Windows 11 settings before a reset, restore them in one click, and debloat with full undo | Rust · Slint |
-| ⚡ | **[DualLink](https://github.com/Rihardo3212/duallink)** | Combine Ethernet and a phone hotspot over a local proxy for faster downloads on Windows | Rust · Slint |
-| 🎉 | **[Party Pit](https://github.com/Rihardo3212/party-pit)** | 26 browser party games where your phone is the controller — host on a TV, join with a room code ([Play live](https://rihardo3212.github.io/party-pit/)) | Svelte 5 · Firebase |
-| 🎛️ | **[App Volume for OpenDeck](https://github.com/Rihardo3212/opendeck-app-volume)** | Windows plugin for OpenDeck that turns stream controller keys and knobs into a live per-app volume mixer | Go · Windows |
-| 🕒 | **[TimePeek](https://github.com/Rihardo3212/timepeek)** | Lightweight Chromium extension that converts highlighted times (like `2pm EST / 7pm GMT`) into your local time with a live countdown | JavaScript · MV3 |
+**[TimePeek](https://github.com/Rihardo3212/timepeek)** (JavaScript)\
+Chromium extension. Highlight a time like `2pm EST` and it shows what that is in your time zone, with a countdown.
 
-## How I like to build
+## What I use
 
-- **Local-first & lightweight** — tools that run straight on your machine with no telemetry, no accounts, and minimal dependencies.
-- **Honest & reversible** — clear previews before changes happen and clean undo when you want things back.
-- **Low friction** — single executables, room-code browser games, and zero-build extensions that work out of the box.
+Rust, Go, JavaScript and Svelte, with Slint for desktop UIs. Some C# / WPF for uni.
